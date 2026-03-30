@@ -1,5 +1,7 @@
 # Handy Wayland Autostart Fix
 
+**Part of the [Patches Index](https://github.com/danielrosehill/Patches-Repos-Index).**
+
 Fix for [Handy](https://github.com/cjpais/Handy) (speech-to-text app) failing to register global hotkeys when auto-started on KDE Plasma Wayland.
 
 ## The Problem
