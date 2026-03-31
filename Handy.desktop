@@ -3,6 +3,6 @@ Type=Application
 Version=1.0
 Name=Handy
 Comment=Handy startup script
-Exec=bash -c 'sleep 5 && /usr/bin/handy --start-hidden'
+Exec=env DISPLAY=:0 /usr/bin/handy
 StartupNotify=false
 Terminal=false
